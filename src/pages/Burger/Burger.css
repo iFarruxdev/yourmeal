@@ -1,0 +1,6 @@
+.index-products__btn[disabled] {
+  color: var(--text-color);
+}
+.index-products__btn[disabled]:active {
+  transform: scale(1);
+}

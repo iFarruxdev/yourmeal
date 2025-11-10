@@ -1,0 +1,115 @@
+@import url(https://fonts.googleapis.com/css2?family=Nunito:wght@100;200;300;400;500;600;800;900&display=swap);
+
+:root {
+  --text-color: #b1b1b1;
+  --active-color: #ffab08;
+  --accent-color: #ff7020;
+  --button-bg-color: #f2f2f3;
+}
+
+html {
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.index-products__title {
+  margin-top: 0px;
+  font-weight: 600;
+  line-height: 1.2;
+  font-size: 40px;
+  color: #000;
+  margin-bottom: 24px;
+}
+.index-products__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+.index-products__item {
+  width: 100%;
+  max-width: 300px;
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 18px;
+}
+.index-products__image {
+  width: 276px;
+  height: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 16px;
+}
+.index-products__price {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 8px;
+  margin-top: 0;
+}
+.index-products__name {
+  font-weight: 400;
+  line-height: 1.3;
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 29px;
+}
+.index-products__weight {
+  font-weight: 400;
+  line-height: 1.3;
+  font-size: 16px;
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+.index-products__btn {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  border: none;
+  background-color: var(--button-bg-color);
+  color: #000;
+}
+.index-products__btn:active {
+  transform: scale(.990);
+  transition: transform .2s ease;
+}
+
+a,
+a::after,
+a::before {
+  text-decoration: none;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+  font-family: "Nunito", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #000;
+  background-color: #F9F9F9;
+}
+
+.container {
+  width: 100%;
+  max-width: 1536px;
+  padding-left: 75px;
+  padding-right: 75px;
+  margin-left: auto;
+  margin-right: auto;
+}
